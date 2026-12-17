@@ -52,6 +52,8 @@ Tenho interesse em tecnologia, programação e inovação.
 - BackEnd
 - Desenvolver e organizar interfaces gráficas para dispositivos móveis
 
+---
+
 <picture align="center">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Math55-99/Math55-99/output/github-contribution-grid-snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Math55-99/Math55-99/output/github-contribution-grid-snake-dark.svg">
