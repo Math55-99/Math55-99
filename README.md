@@ -51,3 +51,5 @@ Tenho interesse em tecnologia, programação e inovação.
 - FrontEnd
 - BackEnd
 - Desenvolver e organizar interfaces gráficas para dispositivos móveis
+
+![Snake animation](https://github.com/Math55-99/Math55-99/blob/output/github-contribution-grid-snake.svg)
